@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description"
+        content="Developer Command Center dashboard interface built with semantic HTML, modern CSS, and vanilla JavaScript." />
+    <title>Developer Command Center</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <header class="topbar" role="banner">
+        <nav class="topbar__nav" aria-label="Primary">
+            <a class="brand" href="#home" aria-label="Developer Command Center home">
+                <span class="brand__mark" aria-hidden="true">DC</span>
+                <span class="brand__text">
+                    <strong>Developer Command Center</strong>
+                    <small>Industrial UI Blueprint</small>
+                </span>
+            </a>
+
+            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="sidebar" data-menu-toggle>
+                <span class="menu-toggle__line" aria-hidden="true"></span>
+                <span class="menu-toggle__line" aria-hidden="true"></span>
+                <span class="menu-toggle__line" aria-hidden="true"></span>
+                <span class="sr-only">Toggle navigation panel</span>
+            </button>
+
+            <div class="topbar__actions" aria-label="Quick actions">
+                <a href="#signals">Signals</a>
+                <a href="#build">Build</a>
+                <button class="button button--ghost" type="button">Deploy</button>
+            </div>
+        </nav>
+    </header>
+
+    <main class="layout" id="home">
+        <aside class="sidebar" id="sidebar" aria-label="Workspace panel">
+            <section class="panel panel--primary" aria-labelledby="panel-title">
+                <p class="eyebrow">Control Surface</p>
+                <h2 id="panel-title">Realtime command stack</h2>
+                <p class="panel__copy">Monitor velocity, surface friction, and ship with a quieter interface built for
+                    focused execution.</p>
+            </section>
+
+            <section class="panel panel--secondary" aria-labelledby="metrics-title">
+                <h3 id="metrics-title">System Metrics</h3>
+                <ul class="metric-list">
+                    <li><span>Latency</span><strong>18ms</strong></li>
+                    <li><span>Uptime</span><strong>99.98%</strong></li>
+                    <li><span>Queue</span><strong>07 tasks</strong></li>
+                </ul>
+            </section>
+        </aside>
+
+        <section class="hero" aria-labelledby="hero-title">
+            <div class="hero__content">
+                <p class="eyebrow">2026 Interface System</p>
+                <h1 id="hero-title">The Future of Digital Craft</h1>
+                <p class="hero__copy">A sharp, grounded command center for modern developers, designed with a macro-grid
+                    floor plan and micro-flex precision.</p>
+                <div class="hero__actions">
+                    <a class="button" href="#build">Start Building</a>
+                    <a class="button button--secondary" href="#signals">View Signals</a>
+                </div>
+            </div>
+            <div class="hero__card" aria-hidden="true">
+                <span class="hero__card-label">Live Fabrication</span>
+                <span class="hero__card-value">24 / 7</span>
+                <span class="hero__card-subvalue">Industrial-grade clarity</span>
+            </div>
+        </section>
+
+        <section class="content-block" id="signals" aria-labelledby="content-grid-title">
+            <div class="section-heading">
+                <p class="eyebrow">Signal Matrix</p>
+                <h2 id="content-grid-title">Modular cards for focus and flow</h2>
+            </div>
+
+            <div class="content-grid">
+                <article class="card">
+                    <span class="card__icon" aria-hidden="true">01</span>
+                    <p class="card__badge">Architecture</p>
+                    <h3>System Integrity Architecture</h3>
+                    <p>Defines runtime invariants, control-plane boundaries, and recovery paths for a stable release
+                        surface.</p>
+                </article>
+
+                <article class="card">
+                    <span class="card__icon" aria-hidden="true">02</span>
+                    <p class="card__badge">Validation</p>
+                    <h3>Automated Edge Validation</h3>
+                    <p>Runs preflight checks across responsive breakpoints, interaction states, and accessibility
+                        thresholds.</p>
+                </article>
+
+                <article class="card">
+                    <span class="card__icon" aria-hidden="true">03</span>
+                    <p class="card__badge">Optimization</p>
+                    <h3>Latency &amp; Threat Optimization</h3>
+                    <p>Balances payload cost, input responsiveness, and defensive UI patterns under production load.</p>
+                </article>
+
+                <article class="card" id="build">
+                    <span class="card__icon" aria-hidden="true">04</span>
+                    <p class="card__badge">Pipeline</p>
+                    <h3>Deployment Orchestration Grid</h3>
+                    <p>Sequences build tasks, release gates, and version stamping into a deterministic delivery lane.
+                    </p>
+                </article>
+
+                <article class="card">
+                    <span class="card__icon" aria-hidden="true">05</span>
+                    <p class="card__badge">Accessibility</p>
+                    <h3>Contrast Assurance Matrix</h3>
+                    <p>Tracks color ratios, focus visibility, and readable hierarchy across high-stress interface
+                        states.</p>
+                </article>
+
+                <article class="card">
+                    <span class="card__icon" aria-hidden="true">06</span>
+                    <p class="card__badge">Observability</p>
+                    <h3>Incident Response Telemetry</h3>
+                    <p>Surfaces event logs, operator notes, and rollback signals for rapid diagnosis and recovery.</p>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer" aria-label="System metadata">
+        <p>Build 2026.07 | DecodeLabs Track 1 | Vanilla HTML/CSS/JS</p>
+        <p>Signal integrity nominal</p>
+    </footer>
+
+    <script src="app.js" defer></script>
+</body>
+
+</html>
